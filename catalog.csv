@@ -1,0 +1,4 @@
+title,categoryId,supplierId,price,storeId,quantity
+"Футболка, хлопок",1,1,750,1,12
+Брюки,2,2,1800,2,7
+Куртка,3,1,4500,3,3

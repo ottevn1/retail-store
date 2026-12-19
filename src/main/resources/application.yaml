@@ -1,0 +1,28 @@
+spring:
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+  application:
+    name: retail-store
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/retail_store}
+    username: ${DB_USERNAME:retail}
+    password: ${DB_PASSWORD:retail}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+server:
+  port: 8081
+  error:
+    include-message: always
+
+app:
+  auth-cookie-secure: ${COOKIE_SECURE:false}
+  jwt-secret: ${JWT_SECRET:retail-store-local-session-signing-key-2026-64-characters-default}
+springdoc:
+  api-docs:
+    version: OPENAPI_3_0
+  swagger-ui:
+    persist-authorization: false
